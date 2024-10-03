@@ -59,13 +59,13 @@
 4. The status of the parking spot is updated
 5. The client receives a payment receipt.
 * **Alternate Flows:** Lack of funds
-* **Exceptions:**system failure
+* **Exceptions:** system failure
 * **Related Use Cases:** UC2
 
 ## 4. Report Generation Use Case
 * **Use Case ID:** UC4
-* **Use Case Name:** Generating reports
-* **Primary Actor:**System Admin
+* **Use Case Name:**  Generating reports
+* **Primary Actor:** System Admin
 * **Preconditions:**
 * Admin logs to the system
 * Monthly data is available
