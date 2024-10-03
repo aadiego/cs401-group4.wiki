@@ -24,45 +24,48 @@ parking garage system
 • The client is notified if the garage is full in case no parking spots are present.
 **Exceptions:**
 • Invalid spot number
-Related Use Cases: UC3
+**Related Use Cases:** UC3
 
 
 ## 2. Parking Spot Assignment Use Case
-Use Case ID: UC2
-Use Case Name: Parking Spot assignment
-Primary Actor: Employee, Customer
-Preconditions: The client is in the parking garage, has logged in to the system, and there is an unoccupied parking spot
-Postconditions: The client is assigned a parking spot, and a ticket is generated with a timestamp
-Basic Flow:
+* **Use Case ID:** UC2
+* **Use Case Name:** Parking Spot assignment
+* **Primary Actor:** Employee, Customer
+* **Preconditions:** The client is in the parking garage, has logged in to the system, and there is an unoccupied parking spot
+* **Postconditions:** The client is assigned a parking spot, and a ticket is generated with a timestamp
+
+**Basic Flow:**
 1.he clients enter the garage.
 2. The system checks in real time the parking spot availability.
 3. The client is assigned a parking spot, and a ticket is generated.
 4. The status is changed to occupied.
 5. The customer views a printed ticket.
 6. The user can view from the GUI the details of the ticket.
-Alternate Flows: there are no spots available, and an error is recorded during ticket
+**Alternate Flows:** 
+• There are no spots available, and an error is recorded during ticket
 generation, prompting the process to restart.
-Exceptions: System failure
-Related Use Cases: UC3 and UC5
+**Exceptions:** System failure
+**Related Use Cases:** UC3 and UC5
 
 ## 3. Payment Processing Use Case
-Use Case ID: UC3
-Use Case Name: Payment Processing
-Primary Actor: Employee, Customer
-Preconditions:
-• The client wants to remove the car
-• The ticket has all the relevant details, and the parking fee is computed
-Postconditions: The fee is paid, and the transaction is logged in. The spot is marked
-unoccupied. The revenue is updated.
-Basic Flow:
+* **Use Case ID:** UC3
+* **Use Case Name:** Payment Processing
+* **Primary Actor:** Employee, Customer
+* **Preconditions:**
+* • The client wants to remove the car
+* • The ticket has all the relevant details, and the parking fee is computed
+* **Postconditions:** The fee is paid, and the transaction is logged in. The spot is marked
+* unoccupied. The revenue is updated.
+
+**Basic Flow:**
 1. The clients pay for the tickets using their preferred mode.
 2. The fee is computed based on the duration of the vehicle in the parking lot.
 3. The payment is processed using the method used to pay for the fee.
 4. The status of the parking spot is updated
 5. The client receives a payment receipt.
-Alternate Flows: Lack of funds
-Exceptions: system failure
-Related Use Cases: UC2
+**Alternate Flows:** Lack of funds
+**Exceptions:**system failure
+**Related Use Cases:** UC2
 
 ## 4. Report Generation Use Case
 Use Case ID: UC4
