@@ -1,12 +1,12 @@
 
-• The goals of the customers are to generate tickets, process payment, and remove a
-vehicle.
-• The employee will manage the parking spots, authenticate users, generate reports, and process payments.
-• The payment system will process payments.
-• The Parking garage system will manage the parking spaces, calculate fees, remove a
-vehicle, authenticate users, and generate reports
-• The primary actors include customers, employees, the parking system, and the
-parking garage system
+* • The goals of the customers are to generate tickets, process payment, and remove a
+* vehicle.
+* • The employee will manage the parking spots, authenticate users, generate reports, and process payments.
+* • The payment system will process payments.
+* • The Parking garage system will manage the parking spaces, calculate fees, remove a
+* vehicle, authenticate users, and generate reports
+* • The primary actors include customers, employees, the parking system, and the
+* parking garage system
 
 ## 1.Ticket generation use Case
 * **Use Case ID:** UC1
