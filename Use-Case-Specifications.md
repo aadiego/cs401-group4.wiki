@@ -9,19 +9,19 @@ vehicle, authenticate users, and generate reports
 parking garage system
 
 ## 1.Ticket generation use Case
-Use Case ID: UC1
-Use Case Name: Ticket generation:
-Primary Actor Employee or Customer
-Preconditions: The user must be authenticated, and the spot for parking needs to be present.
-Postconditions: ticket generation, and the system designates the spot as occupied.
-Basic Flow
+**Use Case ID:** UC1
+**Use Case Name:** Ticket generation:
+**Primary Actor:** Employee or Customer
+**Preconditions:** The user must be authenticated, and the spot for parking needs to be present.
+**Postconditions:** ticket generation, and the system designates the spot as occupied.
+**Basic Flow**
 1. The clients enter the garage.
 2. The system checks in real time the parking spot availability.
 3. The client is assigned a parking spot, and a ticket is generated.
 4. The user can view from the GUI the details of the ticket.
-Alternate Flows:
+**Alternate Flows:**
 • The client is notified if the garage is full in case no parking spots are present.
-Exceptions:
+**Exceptions:**
 • Invalid spot number
 Related Use Cases: UC3
 
