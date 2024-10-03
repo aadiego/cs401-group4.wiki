@@ -20,11 +20,11 @@ parking garage system
 2. The system checks in real time the parking spot availability.
 3. The client is assigned a parking spot, and a ticket is generated.
 4. The user can view from the GUI the details of the ticket.
-**Alternate Flows:**
-• The client is notified if the garage is full in case no parking spots are present.
-**Exceptions:**
-• Invalid spot number
-**Related Use Cases:** UC3
+* **Alternate Flows:**
+* • The client is notified if the garage is full in case no parking spots are present.
+* **Exceptions:**
+* • Invalid spot number
+* **Related Use Cases:** UC3
 
 
 ## 2. Parking Spot Assignment Use Case
@@ -41,11 +41,11 @@ parking garage system
 4. The status is changed to occupied.
 5. The customer views a printed ticket.
 6. The user can view from the GUI the details of the ticket.
-**Alternate Flows:** 
-• There are no spots available, and an error is recorded during ticket
-generation, prompting the process to restart.
-**Exceptions:** System failure
-**Related Use Cases:** UC3 and UC5
+* **Alternate Flows:** 
+* • There are no spots available, and an error is recorded during ticket
+* generation, prompting the process to restart.
+* **Exceptions:** System failure
+* **Related Use Cases:** UC3 and UC5
 
 ## 3. Payment Processing Use Case
 * **Use Case ID:** UC3
@@ -63,47 +63,49 @@ generation, prompting the process to restart.
 3. The payment is processed using the method used to pay for the fee.
 4. The status of the parking spot is updated
 5. The client receives a payment receipt.
-**Alternate Flows:** Lack of funds
-**Exceptions:**system failure
-**Related Use Cases:** UC2
+* **Alternate Flows:** Lack of funds
+* **Exceptions:**system failure
+* **Related Use Cases:** UC2
 
 ## 4. Report Generation Use Case
-Use Case ID: UC4
-Use Case Name: Generating reports
-Primary Actor: System Admin
-Preconditions:
-• Admin logs to the system
-• Monthly data is available
-Postconditions:
-• A comprehensive report is provided
-Basic Flow:
+* **Use Case ID:** UC4
+* **Use Case Name:** Generating reports
+* **Primary Actor:**System Admin
+* **Preconditions:**
+* • Admin logs to the system
+* • Monthly data is available
+* **Postconditions:**
+* • A comprehensive report is provided
+
+**Basic Flow:**
 1. The administrator logs into the system.
 2. They generate reports, either a report on the availability of parking spaces or a
 revenue report.
 3. The data is retrieved in the form of a text file.
 4. The report is generated.
-Extensions or Alternate Flows: No data is selected
-Exceptions: Corruption of data
-Related Use Cases: UC2 and UC5
+* **Extensions or Alternate Flows:** No data is selected
+* **Exceptions:** Corruption of data
+* **Related Use Cases:** UC2 and UC5
 
 
 ## 5. Car Removal Use Case
-Use Case ID: UC5
-Use Case Name: Removing car from the spot
-Primary Actor: Employee, Customer
-Preconditions:
-• There is a valid ticket, and associated fees are paid.
-Postconditions:
-• The assigned parking spot is no longer occupied
-• The client has exited the garage.
-Basic Flow:
+* **Use Case ID:** UC5
+* **Use Case Name:** Removing car from the spot
+* **Primary Actor:** Employee, Customer
+* **Preconditions:**
+* • There is a valid ticket, and associated fees are paid.
+* **Postconditions:**
+* • The assigned parking spot is no longer occupied
+* • The client has exited the garage.
+
+**Basic Flow:**
 1. The client offers a parking ticket to the machine or staff
 2. The details of the ticket are retrieved by the system
 3. The fees are computed, and the client pays
 4. The spot is automatically updated to unoccupied.
-Alternate Flows:
-Exceptions: Lost tickets requiring manual input
-Related Use Cases: UC2 and UC4
+* **Alternate Flows:**
+* **Exceptions:** Lost tickets requiring manual input
+* **Related Use Cases:** UC2 and UC4
 
 
 
