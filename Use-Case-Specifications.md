@@ -39,8 +39,7 @@
 5. The customer views a printed ticket.
 6. The user can view from the GUI the details of the ticket.
 * **Alternate Flows:** 
-* • There are no spots available, and an error is recorded during ticket
-* generation, prompting the process to restart.
+* There are no spots available, and an error is recorded during ticket generation, prompting the process to restart.
 * **Exceptions:** System failure
 * **Related Use Cases:** UC3 and UC5
 
@@ -49,10 +48,9 @@
 * **Use Case Name:** Payment Processing
 * **Primary Actor:** Employee, Customer
 * **Preconditions:**
-* • The client wants to remove the car
-* • The ticket has all the relevant details, and the parking fee is computed
-* **Postconditions:** The fee is paid, and the transaction is logged in. The spot is marked
-* unoccupied. The revenue is updated.
+* The client wants to remove the car
+* The ticket has all the relevant details, and the parking fee is computed
+* **Postconditions:** The fee is paid, and the transaction is logged in. The spot is marked unoccupied. The revenue is updated.
 
 **Basic Flow:**
 1. The clients pay for the tickets using their preferred mode.
@@ -69,15 +67,14 @@
 * **Use Case Name:** Generating reports
 * **Primary Actor:**System Admin
 * **Preconditions:**
-* • Admin logs to the system
-* • Monthly data is available
+* Admin logs to the system
+* Monthly data is available
 * **Postconditions:**
-* • A comprehensive report is provided
+* A comprehensive report is provided
 
 **Basic Flow:**
 1. The administrator logs into the system.
-2. They generate reports, either a report on the availability of parking spaces or a
-revenue report.
+2. They generate reports, either a report on the availability of parking spaces or a revenue report.
 3. The data is retrieved in the form of a text file.
 4. The report is generated.
 * **Extensions or Alternate Flows:** No data is selected
@@ -90,10 +87,10 @@ revenue report.
 * **Use Case Name:** Removing car from the spot
 * **Primary Actor:** Employee, Customer
 * **Preconditions:**
-* • There is a valid ticket, and associated fees are paid.
+* There is a valid ticket, and associated fees are paid.
 * **Postconditions:**
-* • The assigned parking spot is no longer occupied
-* • The client has exited the garage.
+* The assigned parking spot is no longer occupied
+* The client has exited the garage.
 
 **Basic Flow:**
 1. The client offers a parking ticket to the machine or staff
