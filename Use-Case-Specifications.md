@@ -18,9 +18,9 @@
 3. The client is assigned a parking spot, and a ticket is generated.
 4. The user can view from the GUI the details of the ticket.
 * **Alternate Flows:**
-* • The client is notified if the garage is full in case no parking spots are present.
+* The client is notified if the garage is full in case no parking spots are present.
 * **Exceptions:**
-* • Invalid spot number
+* Invalid spot number
 * **Related Use Cases:** UC3
 
 
